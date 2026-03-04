@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programación con objetos</title>
+</head>
+<body>
+    <script>
+        class Alumno {
+            constructor(nom,numMatricula,pobl){
+                this.nombre = nom,
+                this.numMatricula = numMatricula,
+                this.poblacion = pobl
+            }
+            saludar(){
+                alert("Me llamo " + this.nombre)
+            }
+        }
+
+        let maria = new Alumno("María", 2344, "Alcázar");
+        let pepe = new Alumno("Pepe", 23232, "Villafranca");
+        maria.saludar();
+        pepe.saludar();
+
+
+
+        let alumno1 = {
+            nombre: "Pepe",
+            saludar: function(){
+                alert("Hola me llamo " + this.nombre);
+                },
+            numMatricula: 23444,
+            direccion: {
+                calle: "Norte",
+                numero: "11",
+                cp: "13600",
+                poblacion: "Alcázar de San Juan",
+            }
+        }
+
+        let alumno2 = {
+            nombre: "María",
+            saludar: function(){
+                alert("Hola me llamo " + this.nombre);
+                },
+            numMatricula: 3223,
+            poblacion: "Villafranca"
+        }
+
+        console.log(alumno1.direccion.poblacion);
+        
+        
+
+    </script>
+</body>
+</html>
